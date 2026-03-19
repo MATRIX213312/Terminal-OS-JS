@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+body {
+    background: #000;
+    color: inherit;
+    text-decoration: none;
+}
+
+.informations {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 200px;
+}
+
+.back {
+    background: none;
+    border: #00ff00 2px solid;
+    padding: 10px;
+    position: relative;
+    left: 30px;
+    top: 30px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.back a {
+    color: #00ff00;
+}

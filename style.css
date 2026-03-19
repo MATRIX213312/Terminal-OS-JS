@@ -1,0 +1,72 @@
+body {
+    background: black;
+    color: #00ff00;
+    font-family: 'JetBrains Mono', monospace;
+    margin: 0;
+    padding-top: 30px;
+}
+
+.terminal {
+    border: 2px solid white;
+    border-radius: 20px;
+    width: 1400px;
+    height: 600px;
+    /* увеличила, чтобы было место для output */
+    background: black;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.info-terminal {
+    margin-bottom: 10px;
+}
+
+.output {
+    flex: 1;
+    /* занимает всё доступное место между info-terminal и input */
+    overflow-y: auto;
+    white-space: pre-wrap;
+}
+
+.input-line {
+    display: flex;
+}
+
+.input-line .path {
+    margin-right: 10px;
+}
+
+#terminal-input {
+    background: none;
+    border: none;
+    outline: none;
+    color: #00ff00;
+    font-family: 'JetBrains Mono', monospace;
+    flex: 1;
+    caret-color: #00ff00;
+}
+
+#terminal-input::selection {
+    background: white;
+    color: black;
+}
+
+.infoBtn {
+    width: 150px;
+    height: 30px;
+    border-radius: 50px;
+    position: relative;
+    left: 1250px;
+    background: none;
+    border: 2px solid #00ff00;
+    color: #00ff00;
+    cursor: pointer;
+}
+
+.infoBtn a {
+    color: inherit;
+    text-decoration: none;
+}
